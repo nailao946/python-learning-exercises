@@ -1,4 +1,6 @@
-# Python Learning Exercises
+<div align="center">
+
+# 🐍 Python Learning Exercises
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -6,7 +8,24 @@ My personal **Python learning & practice code** from the beginner-to-intermediat
 for basic syntax, built-in functions, OOP, concurrency, networking, regex, plotting and browser automation.
 Each file is a small, runnable standalone example.
 
-## Contents
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+![Level](https://img.shields.io/badge/Level-beginner%20to%20intermediate-green?style=flat-square)
+![Topics](https://img.shields.io/badge/Topics-14-blue?style=flat-square)
+
+</div>
+
+---
+
+## ✨ Highlights
+
+- 📘 **Beginner to intermediate** — syntax, containers, functions, OOP, decorators and iterators
+- 🧵 **Concurrency & networking** — `threading` locks, TCP and UDP client/server sockets
+- 🌐 **Automation & scraping** — Selenium browser control, small web scrapers
+- 📈 **Plotting & mini-projects** — live line charts, 99 times table, stamina timer, mail sending, base conversion
+
+---
+
+## 📚 Contents
 
 | Topic | Folder / files | Examples |
 |-------|----------------|----------|
@@ -25,16 +44,35 @@ Each file is a small, runnable standalone example.
 | Web scraping | `from web/` | small scraping scripts |
 | Mini-projects | `My exercises/` | 99 times table, stamina timer, sending e-mail, sorting, number-base conversion |
 
-## Requirements
+---
+
+## 🚀 Requirements
 
 - Python 3.x (most files only use the standard library)
 - Optional third-party packages used by individual scripts: `matplotlib` (plotting), `selenium` (browser automation), `pandas` / `openpyxl` (spreadsheets), etc.
 
-## Notes
+---
+
+## 📝 Notes
 
 - These are learning notes rather than production code — expect hard-coded paths and quick experiments.
 - The `venv/` and `.idea/` folders are intentionally ignored by Git.
 
-## License
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
+![Standard Library](https://img.shields.io/badge/Standard%20Library-threading%20%7C%20socket%20%7C%20re-3776AB?style=flat-square&logo=python&logoColor=white)
+![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+
+---
+
+## 📄 License
 
 Personal learning code, shared for reference. Please credit this repository if you reuse it.
+
+---
+
+⭐️ From [nailao946](https://github.com/nailao946)
